@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+ux-screenshots/
+public/estado-del-arte/icons/
+

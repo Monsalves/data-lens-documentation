@@ -1,0 +1,29 @@
+{
+  "name": "data-lens-documentation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "predev": "node scripts/aws-icons.mjs",
+    "prebuild": "node scripts/aws-icons.mjs",
+    "build": "astro build",
+    "postbuild": "node scripts/vertical-pdf.mjs && node scripts/validate-vertical.mjs",
+    "check": "astro check",
+    "test": "node --test scripts/*.test.mjs",
+    "preview": "astro preview --host 127.0.0.1",
+    "test:browser": "node scripts/vertical-ux-browser.mjs",
+    "docs:markdown": "node scripts/generate-markdown.mjs"
+  },
+  "dependencies": {
+    "astro": "7.4.4"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "typescript": "^5.9.3"
+  }
+}
+
